@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.4 - 2026-12-02
+
+- Changed: `commons-lang3` actualizado de `3.21.0` a `3.22.0`.
+- Changed: `jackson-databind` actualizado de `2.22.4` a `2.23.0`.
+- Changed: `maven-surefire-plugin` actualizado de `3.6.0` a `3.6.1` y `jacoco-maven-plugin` de `0.8.15` a `0.8.16`.
+- Java 25 con HotSpot sigue siendo el entorno requerido.
+
 ## 3.0.3 - 2026-10-26
 
 - Changed: `commons-lang3` actualizado de `3.20.0` a `3.21.0`.
