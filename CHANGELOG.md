@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.5 - 2026-12-29
+
+- Changed: `jackson-databind` actualizado de `2.23.0` a `2.23.1`.
+- Changed: `maven-surefire-plugin` actualizado de `3.6.1` a `3.7.0` para la ejecución de pruebas.
+- Java 25 con HotSpot sigue siendo el entorno requerido.
+
 ## 3.0.4 - 2026-12-02
 
 - Changed: `commons-lang3` actualizado de `3.21.0` a `3.22.0`.
